@@ -1,12 +1,12 @@
 {
   "site_title": "Ambar Soni — Creative Visual Portfolio",
+  "hero_title": "Creative",
+  "hero_description": "Creative video editor, motion designer and visual creative. I build cinematic edits, AI-assisted visuals, graphic campaigns and 3D experiences.",
+  "favicon": "/assets/uploads/faviicon.jpeg",
+  "location": "Sushant Lok Phase 1, Gurugram, Haryana, India 122009",
+  "email": "ambarsoni5132@gmail.com",
   "phone": "+91 96287 66910",
   "whatsapp": "https://wa.me/919628766910",
-  "hero_title": "Creative",
-  "favicon": "/assets/uploads/professional-dp.jpg",
-  "behance": "https://ambarsoni--portfolio.ambarsoni5132.workers.dev/",
-  "location": "Sushant Lok Phase 1, Gurugram, Haryana, India 122009",
-  "hero_description": "Creative video editor, motion designer and visual creative. I build cinematic edits, AI-assisted visuals, graphic campaigns and 3D experiences.",
-  "email": "ambarsoni5132@gmail.com",
-  "linkedin": "https://www.linkedin.com/in/videoeditingambar"
+  "linkedin": "https://www.linkedin.com/in/videoeditingambar",
+  "behance": "https://ambarsoni--portfolio.ambarsoni5132.workers.dev/"
 }
