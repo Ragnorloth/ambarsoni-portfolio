@@ -105,7 +105,7 @@ function renderSpecialHeader(section,index,kicker){
 }
 
 function renderAiDeck(section,index,items){
-  const cards=items.slice(0,9).map((item,i)=>`<article class="ai-card" data-deck-index="${i}" data-depth="${i}">
+  const cards=items.map((item,i)=>`<article class="ai-card" data-deck-index="${i}" data-depth="${i}">
     <div class="ai-card-media">${specialMediaMarkup(item,'ai')}</div>
     <div class="ai-card-meta"><span>${String(i+1).padStart(2,'0')} / ${esc(item.category||'AI VIDEO')}</span><strong>${esc(item.title||'Untitled')}</strong></div>
   </article>`).join('');
